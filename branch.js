@@ -22,7 +22,7 @@ function emailverifyer() {
 emailverifyer()
 //or
 function emailVerifier() {
-  const allowedDomains = ["@gmail.com", "@outlook.com", "@yahoo.com", "@samsung.com"];
+  const allowedDomains = ["@gmail.com", "@outlook.com", "@yahoo.com", "@samsung.com","icloud.com"];
   const matchedDomain = allowedDomains.find(domain => email.endsWith(domain));
 
   if (matchedDomain) {
