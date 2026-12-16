@@ -31,4 +31,4 @@ function emailVerifier() {
     console.log("invalid mail");
   }
 }
-emailVerifier1();
+emailVerifier();
